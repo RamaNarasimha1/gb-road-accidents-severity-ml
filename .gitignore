@@ -1,0 +1,12 @@
+# Raw dataset (129.9 MB — exceeds GitHub's 100 MB limit; download from Kaggle)
+*.csv
+
+# Python / OS artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+catboost_info/
